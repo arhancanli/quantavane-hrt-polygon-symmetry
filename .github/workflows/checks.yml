@@ -1,0 +1,28 @@
+name: Checks
+# The step fails unless the program ends with the line "RESULT ALL CHECKS PASSED".
+on:
+  push:
+    paths: ['programs/**', '.github/workflows/checks.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+defaults:
+  run:
+    shell: bash -eo pipefail {0}
+    working-directory: programs
+env:
+  PYTHONDONTWRITEBYTECODE: '1'
+jobs:
+  mirror-lemma:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -m pip install --quiet numpy
+      - name: Mirror lemma in AdS3, with controls, two seeds
+        run: |
+          ./run_and_check.sh python3 mirror_lemma_ads3.py 1
+          ./run_and_check.sh python3 mirror_lemma_ads3.py 2

@@ -1,0 +1,9 @@
+seed 1
+passed  part 0: 300 pairs of geodesics, closed formula against direct minimum, largest relative difference 5.6e-04
+passed  part 1: 6000 regions, 38710 pairs of geodesics, 0 timelike, 2337 crossings, 0 of them off the mirror, least margin -1.6e-14
+passed  part 1, control without the condition (timelike pairs expected): 3000 regions, 20312 pairs of geodesics, 204 timelike, 1571 crossings, 204 of them off the mirror, least margin -6.4e-01
+passed  part 2: polygon with mirrors, 1500 arrangements, 0 timelike pairs among turned copies, least margin -5.0e-12, smallest value of the cyclic combination -1.5e-11
+passed  part 2, control with rotations only (timelike pairs expected): 1000 arrangements, 416 timelike pairs among turned copies, least margin -5.1e-02, smallest value of the cyclic combination -5.4e-12
+passed  part 3: 13920 steps, 0 steps that do not change exactly one region
+passed  part 4: symmetries of the larger side of Q_E: 8, orbits [('ABE', 'ABO', 'ACE', 'ACO'), ('ADE',)]
+RESULT ALL CHECKS PASSED
