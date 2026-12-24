@@ -21,8 +21,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python3 -m pip install --quiet numpy
+      - run: python3 -m pip install --quiet numpy scipy
       - name: Mirror lemma in AdS3, with controls, two seeds
         run: |
           ./run_and_check.sh python3 mirror_lemma_ads3.py 1
           ./run_and_check.sh python3 mirror_lemma_ads3.py 2
+      - name: Two cuts at different times in AdS3, with a control, two seeds
+        run: |
+          ./run_and_check.sh python3 two_cuts_ads3.py 1
+          ./run_and_check.sh python3 two_cuts_ads3.py 2
