@@ -1,0 +1,13 @@
+seed 1
+passed  m=3, gaps of kind 1: 1000 cases (733 with clearly different times), below zero 0, zero up to rounding 555, least value -2.8e-13
+passed  m=3, gaps of kind 2: 1000 cases (750 with clearly different times), below zero 0, zero up to rounding 587, least value -9.6e-12
+passed  m=3, gaps of kind 3: 1000 cases (660 with clearly different times), below zero 0, zero up to rounding 537, least value -4.0e-11
+passed  m=5, gaps of kind 1: 1000 cases (734 with clearly different times), below zero 0, zero up to rounding 615, least value -1.3e-10
+passed  m=5, gaps of kind 2: 1000 cases (761 with clearly different times), below zero 0, zero up to rounding 628, least value -2.8e-12
+passed  m=5, gaps of kind 3: 1000 cases (624 with clearly different times), below zero 0, zero up to rounding 572, least value -8.1e-11
+passed  m=7, gaps of kind 1: 1000 cases (762 with clearly different times), below zero 0, zero up to rounding 630, least value -1.3e-11
+passed  m=7, gaps of kind 2: 1000 cases (746 with clearly different times), below zero 0, zero up to rounding 651, least value -2.3e-11
+passed  m=7, gaps of kind 3: 1000 cases (643 with clearly different times), below zero 0, zero up to rounding 596, least value -9.8e-09
+passed  control, m=3, gaps without the symmetry (values below zero expected): 500 cases, below zero 201, least value -4.9e+00
+passed  control, m=5, gaps without the symmetry (values below zero expected): 500 cases, below zero 243, least value -8.2e+00
+RESULT ALL CHECKS PASSED
