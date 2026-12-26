@@ -30,3 +30,7 @@ jobs:
         run: |
           ./run_and_check.sh python3 two_cuts_ads3.py 1
           ./run_and_check.sh python3 two_cuts_ads3.py 2
+      - name: Counting of angles and cases, exact, with controls, two seeds
+        run: |
+          ./run_and_check.sh python3 angle_count.py 1
+          ./run_and_check.sh python3 angle_count.py 2

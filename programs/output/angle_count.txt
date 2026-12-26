@@ -1,0 +1,7 @@
+ok      smaller region: 20000 random points: counted once outside the sector |phi| < x and not at all inside; the region ends in the smaller wedge
+ok      control: copies turned by more than x end in another region in 784 of 4000 cases
+ok      whole region: 20000 random points: counted exactly for |phi| < 180/n degrees; the turned wedges cover the disc
+ok      cases: one time 3000/3000; three times 3000/3000; static (a) 3000/3000; static (a), third time 3000/3000; static (c) 3000/3000; signs 3000/3000
+ok      five equal wedges: times (g,g,-g,g,-g), cases ii,iv,iv,ii,ii
+ok      control: signs in a bulk that depends on time, general times, and neighbours above 180 degrees are not covered
+RESULT ALL CHECKS PASSED
